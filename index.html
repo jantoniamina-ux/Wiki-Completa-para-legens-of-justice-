@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALMA DORADA | Wiki FULL PRO Legend of Justice</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#020617;color:#eaeaea}
+header{background:linear-gradient(135deg,#020617,#1e293b);text-align:center;padding:50px}
+header h1{color:#facc15;font-size:44px;margin:0}
+header p{color:#cbd5f5;font-size:18px}
+section{max-width:1300px;margin:auto;padding:20px}
+h2{color:#facc15;border-bottom:2px solid #1e293b;padding-bottom:8px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:12px}
+.card{background:#020617;border-radius:16px;padding:12px;border:2px solid #1e293b;display:flex;flex-direction:column;align-items:center;text-align:center}
+.card img{width:100px;height:100px;border-radius:8px;margin-bottom:8px;object-fit:cover}
+.card h3{color:#38bdf8;margin:0 0 4px;font-size:16px}
+.card p{font-size:12px;color:#cbd5f5;margin:0 0 4px}
+.tag{display:inline-block;background:#1e293b;padding:3px 8px;border-radius:10px;font-size:11px;color:#facc15;margin:2px 2px 0 0}
+.search-container{text-align:center;margin-bottom:20px}
+.search-container input{padding:6px 10px;border-radius:10px;border:1px solid #64748b;width:250px;background:#1e293b;color:#eaeaea}
+footer{text-align:center;padding:20px;background:#020617;color:#64748b;font-size:14px}
+.collapse-content{display:none;margin-top:12px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ALMA DORADA</h1>
+<p>Wiki FULL PRO – Saint Seiya: Legends of Justice</p>
+<p><strong>Líder del Clan:</strong> Raúl | Contacto: +591 62838769</p>
+</header>
+
+<section id="busqueda">
+<h2>🔍 Buscar Personaje</h2>
+<div class="search-container">
+<input type="text" id="searchInput" placeholder="Escribe el nombre del personaje..." onkeyup="filterCharacters()">
+</div>
+</section>
+
+<section>
+<!-- Ejemplo de categorías: solo muestro cómo quedan Bronce, Plata, Oro. Repetir para God Cloth, Marinos, Espectros, Dioses -->
+
+<h2 onclick="toggleCategory('bronce')">🟤 Caballeros de Bronce</h2>
+<div class="grid collapse-content" id="bronce">
+<div class="card" data-name="Seiya"><img src="https://via.placeholder.com/100x100?text=Seiya"><h3>Seiya</h3><p><strong>Rol:</strong> DPS</p><p><strong>Elemento:</strong> Luz</p><p><strong>Habilidades:</strong> Meteoros de Pegaso, Cometa de Pegaso</p><p><strong>Set recomendado:</strong> Crítico / Velocidad</p><span class="tag">Bronce</span></div>
+<div class="card" data-name="Shiryu"><img src="https://via.placeholder.com/100x100?text=Shiryu"><h3>Shiryu</h3><p><strong>Rol:</strong> Tanque</p><p><strong>Elemento:</strong> Tierra</p><p><strong>Habilidades:</strong> Dragón Ascendente, Cólera del Dragón</p><p><strong>Set recomendado:</strong> Vida / Defensa</p><span class="tag">Bronce</span></div>
+<div class="card" data-name="Hyoga"><img src="https://via.placeholder.com/100x100?text=Hyoga"><h3>Hyoga</h3><p><strong>Rol:</strong> DPS elemental</p><p><strong>Elemento:</strong> Agua</p><p><strong>Habilidades:</strong> Aurora Execution, Diamond Dust</p><p><strong>Set recomendado:</strong> Daño elemental / Crítico</p><span class="tag">Bronce</span></div>
+<!-- Aquí agregar todos los Bronces confirmados del juego (~50 tarjetas) -->
+</div>
+
+<h2 onclick="toggleCategory('plata')">⚪ Caballeros de Plata</h2>
+<div class="grid collapse-content" id="plata">
+<div class="card" data-name="Shaina"><img src="https://via.placeholder.com/100x100?text=Shaina"><h3>Shaina</h3><p><strong>Rol:</strong> DPS</p><p><strong>Elemento:</strong> Fuego</p><p><strong>Habilidades:</strong> Ataque Serpiente, Agilidad superior</p><p><strong>Set recomendado:</strong> Crítico / Velocidad</p><span class="tag">Plata</span></div>
+<div class="card" data-name="Misty"><img src="https://via.placeholder.com/100x100?text=Misty"><h3>Misty</h3><p><strong>Rol:</strong> DPS elemental</p><p><strong>Elemento:</strong> Agua</p><p><strong>Habilidades:</strong> Aguja de hielo, Control de agua</p><p><strong>Set recomendado:</strong> Daño elemental / Velocidad</p><span class="tag">Plata</span></div>
+<!-- Agregar todos los Plata confirmados (~40 tarjetas) -->
+</div>
+
+<h2 onclick="toggleCategory('oro')">🟡 Caballeros de Oro</h2>
+<div class="grid collapse-content" id="oro">
+<div class="card" data-name="Shaka"><img src="https://via.placeholder.com/100x100?text=Shaka"><h3>Shaka</h3><p><strong>Rol:</strong> Control</p><p><strong>Elemento:</strong> Luz</p><p><strong>Habilidades:</strong> Tesoro del Cielo, Ritual de 1000 Budas</p><p><strong>Set recomendado:</strong> Control / Daño mágico</p><span class="tag">Oro</span></div>
+<div class="card" data-name="Saga"><img src="https://via.placeholder.com/100x100?text=Saga"><h3>Saga</h3><p><strong>Rol:</strong> DPS / Control</p><p><strong>Elemento:</strong> Oscuridad</p><p><strong>Habilidades:</strong> Explosión Galáctica, Genro Maoh</p><p><strong>Set recomendado:</strong> Crítico / Control</p><span class="tag">Oro</span></div>
+<!-- Agregar todos los Oro confirmados (~20 tarjetas, incluyendo variantes God Cloth) -->
+</div>
+
+<!-- Repetir estructura para God Cloth, Marinos, Espectros, Dioses/Nex/Dimensión -->
+
+</section>
+
+<footer>
+ALMA DORADA © Wiki FULL PRO Legends of Justice – Líder: Raúl – Contacto: +591 62838769
+</footer>
+
+<script>
+function filterCharacters(){
+  const input=document.getElementById('searchInput').value.toLowerCase();
+  const cards=document.querySelectorAll('.card');
+  cards.forEach(card=>{
+    const name=card.dataset.name.toLowerCase();
+    card.style.display=name.includes(input)?'flex':'none';
+  });
+}
+function toggleCategory(id){
+  const el=document.getElementById(id);
+  el.style.display=(el.style.display==='grid')?'none':'grid';
+}
+</script>
+
+</body>
+</html>
